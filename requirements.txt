@@ -1,0 +1,4 @@
+# docxcompose 1.4 imports pkg_resources, removed in newer setuptools.
+setuptools>=70,<81
+python-docx==1.2.0
+docxcompose==1.4.0
